@@ -1,0 +1,13 @@
+{
+  "name": "Palava Hut",
+  "short_name": "Palava Hut",
+  "description": "Announcements, events, prayer and chat for faith and community groups in Liberia.",
+  "id": "/", "start_url": "/", "scope": "/",
+  "display": "standalone",
+  "background_color": "#26337a", "theme_color": "#26337a", "lang": "en",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
